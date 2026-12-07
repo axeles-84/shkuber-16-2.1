@@ -275,5 +275,4 @@ microk8s kubectl exec -it <имя_пода> -c multitool -- tail -f /shared/data
 
 ---
 
-## ✅ Заключение
-Все три задания выполнены успешно. Настроен обмен данными через `emptyDir`, проверена работа `PersistentVolume` с политикой `Retain`, а также работа `StorageClass`.
+
